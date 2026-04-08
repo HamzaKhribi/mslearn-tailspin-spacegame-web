@@ -1,0 +1,21 @@
+# DbCost Policy: testPolicy
+# Version: sha256:957fa3620ae3c74f
+# Generated: 2026-04-08T11:37:16Z
+# DO NOT edit the version hash — it is used for audit trail verification.
+
+name: testpolicy
+display_name: "testPolicy"
+scope: org
+active: true
+
+rules:
+  - type: max_monthly_cost
+    severity: block
+    environments: []
+    parameters:
+      threshold: 100
+  - type: max_cost_increase_abs
+    severity: block
+    environments: []
+    parameters:
+      threshold: 50
