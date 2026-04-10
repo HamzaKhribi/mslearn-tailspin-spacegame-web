@@ -1,0 +1,30 @@
+# DbCost Policy: mypolicy
+# Version: sha256:347f656bf40a431c
+# Generated: 2026-04-10T15:36:53Z
+# DO NOT edit the version hash — it is used for audit trail verification.
+
+name: mypolicy
+display_name: "mypolicy"
+scope: org
+active: true
+
+rules:
+  - type: max_monthly_cost
+    severity: block
+    environments: []
+    parameters:
+      threshold: 100
+  - type: max_cost_increase_pct
+    severity: block
+    environments: []
+    parameters:
+      threshold: 20
+  - type: required_tags
+    severity: block
+    environments: []
+    parameters:
+      tags: []
+  - type: photon_not_allowed
+    severity: block
+    environments: []
+    parameters: {}
