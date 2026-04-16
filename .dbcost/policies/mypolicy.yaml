@@ -1,0 +1,21 @@
+# DbCost Policy: mypolicy
+# Version: sha256:cbe552a3cb6fb78a
+# Generated: 2026-04-16T21:08:03Z
+# DO NOT edit the version hash — it is used for audit trail verification.
+
+name: mypolicy
+display_name: "mypolicy"
+scope: product
+active: true
+
+rules:
+  - type: allowed_instance_types
+    severity: block
+    environments: []
+    parameters:
+      whitelist: [Standard_D4ds_v5]
+  - type: required_tags
+    severity: block
+    environments: []
+    parameters:
+      tags: []
